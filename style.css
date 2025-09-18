@@ -1,0 +1,24 @@
+/* Set background to transparent (fallback: white) */
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent; /* Will appear white on most browsers */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full height of viewport */
+}
+
+/* Image container just to keep layout clean */
+.image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Image styling */
+#center-image {
+  max-width: 80%; /* Responsive scaling */
+  max-height: 80%;
+  object-fit: contain; /* Prevent distortion */
+}
